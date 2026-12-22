@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify saved results
+        run: python scripts/verify_results.py
+
+      # The dataset split uses scikit-learn. No other package is needed.
+      - name: Install scikit-learn
+        run: pip install "scikit-learn>=1.3,<2"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v

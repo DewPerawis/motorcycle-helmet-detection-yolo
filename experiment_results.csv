@@ -1,0 +1,6 @@
+name,label,model,best_epoch,total_epochs,best_mAP50,best_mAP5095,best_precision,best_recall,best_F1,final_mAP50,training_time_min,results_csv_path,optimizer,lr0,batch,epochs,mixup,actual_training_time_min
+baseline,Baseline (YOLOv8n),yolov8n,23,50,0.8533,0.4969,0.7671,0.8253,0.7952,0.8164,64.5,runs/detect/helmet_detection/results.csv,SGD,0.01,8,50,0.0,
+modified_nano,Modified (YOLOv8n),yolov8n,63,100,0.857,0.4908,0.7899,0.8381,0.8133,0.8272,18.6,runs/detect/runs/detect/modified_nano/results.csv,AdamW,0.001,16,100,0.15,
+modified_small,Modified (YOLOv8s),yolov8s,39,100,0.8624,0.5023,0.8185,0.7861,0.8019,0.8024,21.8,runs/detect/modified_small/results.csv,AdamW,0.001,16,100,0.15,23.6
+modified_medium,Modified (YOLOv8m),yolov8m,40,100,0.8667,0.492,0.7836,0.8196,0.8012,0.8022,41.5,runs/detect/modified_medium/results.csv,AdamW,0.001,8,100,0.15,43.4
+tuned_medium,Tuned (YOLOv8m),yolov8m,15,100,0.8414,0.4985,0.7705,0.8122,0.7908,0.7512,42.9,runs/detect/tuned_medium/results.csv,AdamW,0.0005,8,100,0.00021,44.9

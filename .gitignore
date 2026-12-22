@@ -1,0 +1,27 @@
+# Datasets
+dataset/
+helmet_yolo_dataset/
+test-img/
+
+# Training outputs and model weights
+runs/
+*.pt
+
+# HTML report
+report/report.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Documents
+*.pdf
+*.pptx
+*.docx
+keep/
+
+# OS files
+.DS_Store
+Thumbs.db

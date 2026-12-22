@@ -1,0 +1,5 @@
+train: helmet_yolo_dataset/images/train
+val: helmet_yolo_dataset/images/val
+
+nc: 2
+names: ['helmet', 'head']
